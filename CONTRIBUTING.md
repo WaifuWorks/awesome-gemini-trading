@@ -8,7 +8,7 @@ Thanks for helping make this the best free place to learn trading with Claude.
 - **Add a strategy page.** Must cite a real, published source (paper, book or well-known practitioner write-up).
 - **Add a runnable example** in `code/strategies/` using `qtlib.py` (must run with `--synthetic`).
 - **Suggest a resource** (library, dataset, course) with the [issue template](.github/ISSUE_TEMPLATE/suggest-a-resource.md).
-- **Improve a prompt.** Better Ask Claude prompts are very welcome.
+- **Improve a prompt.** Better Ask Gemini prompts are very welcome.
 
 ## Rules for content
 

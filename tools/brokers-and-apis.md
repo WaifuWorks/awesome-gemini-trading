@@ -31,7 +31,7 @@ Choose a broker for its **API**, **paper trading**, **costs** and **the markets 
 - [ ] Real costs: commissions, spreads, FX conversion, borrow, funding, data fees
 - [ ] Is it regulated where you live, and how are client assets protected?
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20live%20in%20%5Bcountry%5D%20and%20want%20to%20trade%20%5Bmarkets%5D%20systematically%20with%20a%20%5Bsize%5D%20account.%20Compare%20suitable%20brokers%20on%20API%20quality%2C%20paper%20trading%2C%20costs%2C%20regulation%20and%20Claude%2FMCP%20integration%2C%20and%20recommend%20a%20setup%20that%20starts%20on%20paper.%20Remind%20me%20to%20verify%20current%20fees%20and%20availability%20on%20their%20official%20sites.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%20live%20in%20%5Bcountry%5D%20and%20want%20to%20trade%20%5Bmarkets%5D%20systematically%20with%20a%20%5Bsize%5D%20account.%20Compare%20suitable%20brokers%20on%20API%20quality%2C%20paper%20trading%2C%20costs%2C%20regulation%20and%20Gemini%2FMCP%20integration%2C%20and%20recommend%20a%20setup%20that%20starts%20on%20paper.%20Remind%20me%20to%20verify%20current%20fees%20and%20availability%20on%20their%20official%20sites.)
 
 All 24 venues with their MCP servers and skills: **[quants.md/brokers](https://quants.md/brokers/)**
 

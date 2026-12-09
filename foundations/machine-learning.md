@@ -42,7 +42,7 @@ Finds the few directions that explain most of the variation in many correlated s
 
 Tools: the [ML4T skills](https://quants.md/skills/ml4t-skills/) on quants.md package leakage-safe ML and validation as Claude skills; the [/walkforward command](https://quants.md/commands/walkforward/) automates walk-forward tests.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Teach%20me%20walk-forward%20validation%20and%20purged%20k-fold%20cross-validation%20for%20a%20machine-learning%20trading%20model.%20Explain%20why%20random%20K-fold%20leaks%20information%20on%20time%20series%2C%20then%20write%20Python%20%28scikit-learn%20%2B%20pandas%29%20that%20does%20a%20walk-forward%20evaluation%20of%20a%20ridge%20regression%20predicting%20next-week%20returns%20from%205%20lagged%20features%2C%20reporting%20out-of-sample%20Sharpe%20after%2010%20bps%20costs.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Teach%20me%20walk-forward%20validation%20and%20purged%20k-fold%20cross-validation%20for%20a%20machine-learning%20trading%20model.%20Explain%20why%20random%20K-fold%20leaks%20information%20on%20time%20series%2C%20then%20write%20Python%20%28scikit-learn%20%2B%20pandas%29%20that%20does%20a%20walk-forward%20evaluation%20of%20a%20ridge%20regression%20predicting%20next-week%20returns%20from%205%20lagged%20features%2C%20reporting%20out-of-sample%20Sharpe%20after%2010%20bps%20costs.)
 
 ## A sane ML research loop
 

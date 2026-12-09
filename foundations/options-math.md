@@ -44,7 +44,7 @@ Plug the market price into Black–Scholes and solve for σ: that's implied vola
 
 **Gamma vs theta** is the central trade-off: long options = long gamma, pay theta; short options = collect theta, short gamma. [Gamma scalping](https://hft.md/formulas/options/gamma-scalping/) shows how delta-hedging turns realised volatility into P&L.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Explain%20options%20Greeks%20to%20me%20using%20one%20running%20example%3A%20a%2030-day%20at-the-money%20call%20on%20a%20%24100%20stock%20with%2020%25%20implied%20volatility.%20Show%20approximate%20delta%2C%20gamma%2C%20vega%20and%20theta%20values%2C%20what%20happens%20to%20my%20P%26L%20if%20the%20stock%20moves%205%25%20tomorrow%20vs%20stays%20flat%20for%20a%20week%2C%20and%20why%20option%20sellers%20are%20%22short%20gamma%22.%20Then%20quiz%20me.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Explain%20options%20Greeks%20to%20me%20using%20one%20running%20example%3A%20a%2030-day%20at-the-money%20call%20on%20a%20%24100%20stock%20with%2020%25%20implied%20volatility.%20Show%20approximate%20delta%2C%20gamma%2C%20vega%20and%20theta%20values%2C%20what%20happens%20to%20my%20P%26L%20if%20the%20stock%20moves%205%25%20tomorrow%20vs%20stays%20flat%20for%20a%20week%2C%20and%20why%20option%20sellers%20are%20%22short%20gamma%22.%20Then%20quiz%20me.)
 
 ## Claude tools for options
 

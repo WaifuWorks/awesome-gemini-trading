@@ -116,7 +116,7 @@ Plain-English definitions. 📘 links open the interactive formula on [hft.md](h
 - **Walk-forward**: repeatedly optimise on past data and test on the next unseen period.
 - **Z-score**: how many standard deviations a value is from its mean. 📘 [Z-score](https://hft.md/formulas/distributions/z-score/)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Quiz%20me%20on%20quant%20trading%20vocabulary.%20Pick%2010%20terms%20%28Sharpe%2C%20drawdown%2C%20alpha%2C%20beta%2C%20contango%2C%20funding%20rate%2C%20look-ahead%20bias%2C%20Kelly%2C%20implied%20volatility%2C%20turnover%29%2C%20ask%20me%20to%20define%20each%20in%20my%20own%20words%20one%20at%20a%20time%2C%20then%20correct%20and%20sharpen%20my%20definitions.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Quiz%20me%20on%20quant%20trading%20vocabulary.%20Pick%2010%20terms%20%28Sharpe%2C%20drawdown%2C%20alpha%2C%20beta%2C%20contango%2C%20funding%20rate%2C%20look-ahead%20bias%2C%20Kelly%2C%20implied%20volatility%2C%20turnover%29%2C%20ask%20me%20to%20define%20each%20in%20my%20own%20words%20one%20at%20a%20time%2C%20then%20correct%20and%20sharpen%20my%20definitions.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

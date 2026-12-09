@@ -39,7 +39,11 @@ Copy this into your project and tick it honestly before you believe a result.
 - [ ] Position-sizing rule decided ([sizing guide](../risk/position-sizing.md))
 - [ ] Guardrails installed if Claude can reach a broker ([guardrails](../gemini/guardrails.md))
 
-[![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20backtesting%2Fchecklist.md.%20Then%20audit%20code%2Fstrategies%2Fmomentum_cross_sectional.py%20against%20every%20item%20in%20the%20checklist%2C%20mark%20each%20as%20pass%20%2F%20fail%20%2F%20not%20applicable%20with%20a%20one-line%20reason%2C%20and%20propose%20concrete%20code%20changes%20for%20every%20fail.&repo=RitOnchain%2Fawesome-claude-trading)
+[![Run in Antigravity](https://img.shields.io/badge/Run_in_Antigravity-→-191919?style=for-the-badge&logo=googlegemini&logoColor=4285F4)](../gemini/getting-started.md)
+
+```bash
+agy "Read backtesting/checklist.md. Then audit code/strategies/momentum_cross_sectional.py against every item in the checklist, mark each as pass / fail / not applicable with a one-line reason, and propose concrete code changes for every fail."
+```
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

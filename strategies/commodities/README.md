@@ -10,7 +10,7 @@ Futures-curve, momentum and skewness strategies.
 | [Commodity momentum](commodity-momentum.md) | Commodities that have been rising tend to keep rising for a while. | 🟢 Beginner | — |
 | [Commodity skewness](commodity-skewness.md) | Short the lottery-ticket commodities, buy the ones with negative skew. | 🔴 Advanced | — |
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20learning%20quant%20trading.%20Here%20is%20a%20list%20of%20Commodities%20strategies%3A%20Commodity%20carry%20%28term%20structure%29%3B%20Commodity%20momentum%3B%20Commodity%20skewness.%20Explain%20in%20simple%20words%20what%20family%20each%20belongs%20to%20%28momentum%2C%20value%2C%20carry%2C%20risk%20premium%2C%20arbitrage%2C%20seasonal%29%2C%20which%20two%20a%20beginner%20should%20study%20first%20and%20why%2C%20and%20give%20me%20a%202-week%20study%20plan.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%27m%20learning%20quant%20trading.%20Here%20is%20a%20list%20of%20Commodities%20strategies%3A%20Commodity%20carry%20%28term%20structure%29%3B%20Commodity%20momentum%3B%20Commodity%20skewness.%20Explain%20in%20simple%20words%20what%20family%20each%20belongs%20to%20%28momentum%2C%20value%2C%20carry%2C%20risk%20premium%2C%20arbitrage%2C%20seasonal%29%2C%20which%20two%20a%20beginner%20should%20study%20first%20and%20why%2C%20and%20give%20me%20a%202-week%20study%20plan.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

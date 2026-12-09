@@ -138,7 +138,7 @@ More: [data sources guide](data-sources.md)
 
 The full, tagged list of agents is on **[quants.md/agents](https://quants.md/agents/)**.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20choosing%20a%20Python%20backtesting%20framework.%20Compare%20backtesting.py%2C%20vectorbt%2C%20bt%2C%20Backtrader%2C%20Zipline-reloaded%2C%20LEAN%20and%20NautilusTrader%20on%3A%20learning%20curve%2C%20speed%2C%20multi-asset%20support%2C%20live-trading%20path%2C%20maintenance%20status%2C%20and%20best%20use%20case.%20Recommend%20one%20for%20a%20beginner%2C%20one%20for%20factor%20research%20and%20one%20for%20crypto%20live%20trading.%20Note%20that%20maintenance%20status%20may%20have%20changed%20and%20tell%20me%20how%20to%20check.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%27m%20choosing%20a%20Python%20backtesting%20framework.%20Compare%20backtesting.py%2C%20vectorbt%2C%20bt%2C%20Backtrader%2C%20Zipline-reloaded%2C%20LEAN%20and%20NautilusTrader%20on%3A%20learning%20curve%2C%20speed%2C%20multi-asset%20support%2C%20live-trading%20path%2C%20maintenance%20status%2C%20and%20best%20use%20case.%20Recommend%20one%20for%20a%20beginner%2C%20one%20for%20factor%20research%20and%20one%20for%20crypto%20live%20trading.%20Note%20that%20maintenance%20status%20may%20have%20changed%20and%20tell%20me%20how%20to%20check.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

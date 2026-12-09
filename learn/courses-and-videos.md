@@ -28,7 +28,7 @@ Jane Street publishes a remarkable amount for free: a probability & markets guid
 - [Kaggle](https://www.kaggle.com/): past market-prediction competitions (Jane Street, Optiver, G-Research) with real data and winning solutions
 - [hft.md question bank](https://hft.md/questions/): 50 interview questions with simulators
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Design%20me%20a%20free%2012-week%20self-study%20curriculum%20for%20becoming%20a%20quant%20researcher%2C%20using%20MIT%20OCW%2018.S096%2C%20the%20hft.md%20course%2C%20An%20Introduction%20to%20Statistical%20Learning%20and%20Kaggle%20market%20competitions.%20Give%20weekly%20goals%2C%20hours%2C%20and%20a%20project%20every%203%20weeks.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Design%20me%20a%20free%2012-week%20self-study%20curriculum%20for%20becoming%20a%20quant%20researcher%2C%20using%20MIT%20OCW%2018.S096%2C%20the%20hft.md%20course%2C%20An%20Introduction%20to%20Statistical%20Learning%20and%20Kaggle%20market%20competitions.%20Give%20weekly%20goals%2C%20hours%2C%20and%20a%20project%20every%203%20weeks.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

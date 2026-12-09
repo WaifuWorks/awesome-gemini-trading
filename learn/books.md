@@ -59,7 +59,7 @@ Don't read them all. Pick one per stage, finish it, apply it. The **[hft.md Quan
 | *Option Volatility and Pricing*, Sheldon Natenberg | The practitioner's options bible |
 | *Flash Boys*, Michael Lewis | A (one-sided) story of HFT, a good discussion starter |
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20at%20%5Bbeginner%20%2F%20intermediate%20%2F%20advanced%5D%20level%20in%20quant%20trading%2C%20I%20code%20in%20%5Blanguage%5D%2C%20and%20I%20care%20most%20about%20%5Bmarkets%5D.%20From%20classic%20quant%20and%20trading%20books%2C%20recommend%20exactly%203%20to%20read%20next%20in%20order%2C%20with%20what%20I%20should%20take%20from%20each%20and%20one%20exercise%20per%20book%20to%20apply%20it.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%27m%20at%20%5Bbeginner%20%2F%20intermediate%20%2F%20advanced%5D%20level%20in%20quant%20trading%2C%20I%20code%20in%20%5Blanguage%5D%2C%20and%20I%20care%20most%20about%20%5Bmarkets%5D.%20From%20classic%20quant%20and%20trading%20books%2C%20recommend%20exactly%203%20to%20read%20next%20in%20order%2C%20with%20what%20I%20should%20take%20from%20each%20and%20one%20exercise%20per%20book%20to%20apply%20it.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

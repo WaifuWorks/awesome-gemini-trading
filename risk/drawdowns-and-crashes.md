@@ -42,7 +42,7 @@ In this repo:
 
 ## Your crash drill
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Stress-test%20my%20portfolio.%20I%27ll%20paste%20my%20positions%20%28ticker%2C%20weight%2C%20long%2Fshort%29.%20For%20each%20of%20these%20historical%20scenarios%20estimate%20the%20P%26L%20using%20reasonable%20proxy%20moves%3A%20Oct%201987%2C%20Aug%202007%20quant%20quake%2C%20Sep-Oct%202008%2C%20Feb%202018%20Volmageddon%2C%20Mar%202020%20COVID%2C%202022%20rates%20shock.%20Show%20a%20table%2C%20the%20worst%20scenario%2C%20and%203%20concrete%20changes%20that%20would%20reduce%20the%20worst%20loss.%20Wait%20for%20me%20to%20paste.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Stress-test%20my%20portfolio.%20I%27ll%20paste%20my%20positions%20%28ticker%2C%20weight%2C%20long%2Fshort%29.%20For%20each%20of%20these%20historical%20scenarios%20estimate%20the%20P%26L%20using%20reasonable%20proxy%20moves%3A%20Oct%201987%2C%20Aug%202007%20quant%20quake%2C%20Sep-Oct%202008%2C%20Feb%202018%20Volmageddon%2C%20Mar%202020%20COVID%2C%202022%20rates%20shock.%20Show%20a%20table%2C%20the%20worst%20scenario%2C%20and%203%20concrete%20changes%20that%20would%20reduce%20the%20worst%20loss.%20Wait%20for%20me%20to%20paste.)
 
 🧰 Claude Code: [/risk-report](https://quants.md/commands/risk-report/) runs exposure, concentration, VaR, drawdown and stress tests on positions or a backtest.
 

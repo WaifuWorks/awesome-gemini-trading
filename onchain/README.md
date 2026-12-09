@@ -34,7 +34,7 @@ Crypto markets run 24/7, publish their order books and transactions openly, and 
 - Skills: [defillama-skills](https://quants.md/skills/defillama-skills/) · [onchainos-skills](https://quants.md/skills/onchainos-skills/) · [tokenomist-cli](https://quants.md/skills/tokenomist-cli/) (unlocks & vesting)
 - Track whales and smart money for free: [hft.md/insider](https://hft.md/insider/)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20a%20crypto%20trader%20who%20wants%20to%20become%20systematic.%20Give%20me%20a%204-week%20plan%20to%20learn%20crypto%20quant%3A%20week%201%20data%20and%20returns%2C%20week%202%20trend%20and%20volatility%20sizing%2C%20week%203%20funding%20and%20basis%20trades%2C%20week%204%20risk%20and%20exchange%20safety.%20For%20each%20week%20list%20concepts%2C%20a%20Python%20mini-project%20using%20ccxt%20or%20free%20data%2C%20and%20one%20common%20mistake%20to%20avoid.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%27m%20a%20crypto%20trader%20who%20wants%20to%20become%20systematic.%20Give%20me%20a%204-week%20plan%20to%20learn%20crypto%20quant%3A%20week%201%20data%20and%20returns%2C%20week%202%20trend%20and%20volatility%20sizing%2C%20week%203%20funding%20and%20basis%20trades%2C%20week%204%20risk%20and%20exchange%20safety.%20For%20each%20week%20list%20concepts%2C%20a%20Python%20mini-project%20using%20ccxt%20or%20free%20data%2C%20and%20one%20common%20mistake%20to%20avoid.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

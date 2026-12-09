@@ -33,7 +33,7 @@ Blockchains are public databases: every transfer, swap and liquidation is record
 
 More in [data sources](../tools/data-sources.md#crypto--on-chain).
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Help%20me%20test%20one%20on-chain%20signal%20honestly%3A%20%22large%20stablecoin%20inflows%20to%20exchanges%20predict%20higher%20BTC%20returns%20over%20the%20next%207%20days%22.%20Write%20the%20research%20plan%20%28data%20source%2C%20how%20to%20avoid%20look-ahead%20in%20wallet%20labels%2C%20the%20exact%20signal%2C%20the%20test%2C%20the%20baseline%2C%20and%20what%20result%20would%20reject%20it%29%2C%20then%20the%20Python%20skeleton.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Help%20me%20test%20one%20on-chain%20signal%20honestly%3A%20%22large%20stablecoin%20inflows%20to%20exchanges%20predict%20higher%20BTC%20returns%20over%20the%20next%207%20days%22.%20Write%20the%20research%20plan%20%28data%20source%2C%20how%20to%20avoid%20look-ahead%20in%20wallet%20labels%2C%20the%20exact%20signal%2C%20the%20test%2C%20the%20baseline%2C%20and%20what%20result%20would%20reject%20it%29%2C%20then%20the%20Python%20skeleton.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

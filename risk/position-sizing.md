@@ -46,7 +46,7 @@ The mathematically growth-optimal size, but it's brutal on drawdowns and very se
 | Max gross leverage | 1–2× until you've been live a year |
 | Max drawdown before review | 15–20% → stop, review, resize |
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Build%20me%20a%20position-size%20calculator%20in%20Python%20that%20takes%20equity%2C%20risk%20percent%2C%20entry%2C%20stop%2C%20and%20optionally%20ATR%20and%20target%20volatility%2C%20and%20prints%20the%20size%20under%20fixed-fractional%2C%20ATR-stop%2C%20volatility-target%20and%20half-Kelly%20methods%20side%20by%20side%2C%20with%20the%20dollar%20loss%20at%20the%20stop%20for%20each.%20Add%20input%20validation%20and%20clear%20comments.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Build%20me%20a%20position-size%20calculator%20in%20Python%20that%20takes%20equity%2C%20risk%20percent%2C%20entry%2C%20stop%2C%20and%20optionally%20ATR%20and%20target%20volatility%2C%20and%20prints%20the%20size%20under%20fixed-fractional%2C%20ATR-stop%2C%20volatility-target%20and%20half-Kelly%20methods%20side%20by%20side%2C%20with%20the%20dollar%20loss%20at%20the%20stop%20for%20each.%20Add%20input%20validation%20and%20clear%20comments.)
 
 🧰 In Claude Code: [/position-size command](https://quants.md/commands/position-size/) (fixed-fractional, ATR and half-Kelly side by side) · [position-sizing skill](https://quants.md/skills/position-sizing/) on quants.md
 

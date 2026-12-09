@@ -37,7 +37,7 @@ Betting **twice** Kelly gives zero long-run growth; beyond that, you go broke wi
 
 📘 Interactive: [Lesson 20 · Kelly criterion (3D)](https://hft.md/learn/kelly/) · [Kelly formula](https://hft.md/formulas/risk/kelly-criterion/) · [Risk of ruin](https://hft.md/formulas/risk/risk-of-ruin/)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Simulate%20the%20Kelly%20criterion%20for%20me%20in%20Python%3A%20a%20bet%20with%2055%25%20win%20probability%20at%20even%20odds%2C%201%2C000%20bets%2C%202%2C000%20simulated%20paths%2C%20for%20bet%20fractions%20of%200.25x%2C%200.5x%2C%201x%20and%202x%20Kelly.%20Plot%20median%20and%205th-percentile%20wealth%2C%20report%20the%20probability%20of%20a%2050%25%20drawdown%20for%20each%2C%20and%20explain%20the%20results%20in%20plain%20English.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Simulate%20the%20Kelly%20criterion%20for%20me%20in%20Python%3A%20a%20bet%20with%2055%25%20win%20probability%20at%20even%20odds%2C%201%2C000%20bets%2C%202%2C000%20simulated%20paths%2C%20for%20bet%20fractions%20of%200.25x%2C%200.5x%2C%201x%20and%202x%20Kelly.%20Plot%20median%20and%205th-percentile%20wealth%2C%20report%20the%20probability%20of%20a%2050%25%20drawdown%20for%20each%2C%20and%20explain%20the%20results%20in%20plain%20English.)
 
 ## Where it shows up
 

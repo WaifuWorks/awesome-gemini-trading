@@ -37,7 +37,7 @@ Questions to ask:
 4. Is the **drawdown** something you'd survive emotionally and financially?
 5. Does it beat the **benchmark** on Sharpe, not just CAGR?
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27ll%20paste%20a%20backtest%20results%20table%20with%20CAGR%2C%20volatility%2C%20Sharpe%2C%20t-stat%2C%20max%20drawdown%20and%20hit%20rate%20for%20the%20full%20sample%2C%20a%2030%25%20hold-out%2C%20gross%20returns%20and%20a%20benchmark.%20Interpret%20it%20like%20a%20portfolio%20manager%3A%20is%20it%20cost-sensitive%2C%20overfit%2C%20statistically%20meaningful%2C%20survivable%2C%20and%20better%20than%20the%20benchmark%3F%20End%20with%20a%20one-line%20verdict.%20Wait%20for%20me%20to%20paste.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%27ll%20paste%20a%20backtest%20results%20table%20with%20CAGR%2C%20volatility%2C%20Sharpe%2C%20t-stat%2C%20max%20drawdown%20and%20hit%20rate%20for%20the%20full%20sample%2C%20a%2030%25%20hold-out%2C%20gross%20returns%20and%20a%20benchmark.%20Interpret%20it%20like%20a%20portfolio%20manager%3A%20is%20it%20cost-sensitive%2C%20overfit%2C%20statistically%20meaningful%2C%20survivable%2C%20and%20better%20than%20the%20benchmark%3F%20End%20with%20a%20one-line%20verdict.%20Wait%20for%20me%20to%20paste.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

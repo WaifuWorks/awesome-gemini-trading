@@ -18,7 +18,7 @@ All 13 scripts in [`code/`](../code/README.md) follow these rules by default: ne
 
 ## Claude as your skeptic
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Act%20as%20the%20head%20of%20risk%20at%20a%20quant%20fund%20reviewing%20a%20junior%27s%20backtest.%20I%20will%20paste%20code%20and%20results.%20Check%20for%3A%20look-ahead%20bias%2C%20survivorship%20bias%2C%20unrealistic%20fills%2C%20missing%20or%20too-low%20costs%2C%20data-snooping%20%28how%20many%20variants%20were%20tried%3F%29%2C%20too-short%20samples%2C%20regime%20dependence%20and%20capacity.%20Give%20a%20verdict%20%28pass%20%2F%20fix%20%2F%20reject%29%20and%20the%203%20most%20important%20tests%20to%20run%20next.%20Wait%20for%20me%20to%20paste.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Act%20as%20the%20head%20of%20risk%20at%20a%20quant%20fund%20reviewing%20a%20junior%27s%20backtest.%20I%20will%20paste%20code%20and%20results.%20Check%20for%3A%20look-ahead%20bias%2C%20survivorship%20bias%2C%20unrealistic%20fills%2C%20missing%20or%20too-low%20costs%2C%20data-snooping%20%28how%20many%20variants%20were%20tried%3F%29%2C%20too-short%20samples%2C%20regime%20dependence%20and%20capacity.%20Give%20a%20verdict%20%28pass%20%2F%20fix%20%2F%20reject%29%20and%20the%203%20most%20important%20tests%20to%20run%20next.%20Wait%20for%20me%20to%20paste.)
 
 Prefer it automated inside Claude Code? quants.md has ready-made components:
 

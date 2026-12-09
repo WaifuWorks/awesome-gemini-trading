@@ -37,7 +37,7 @@ Protect yourself with tight slippage limits, private transaction relays and spli
 
 Borrow/lend rates in DeFi and perp funding rates are the crypto version of interest-rate carry, the basis of the [funding-rate strategy](../strategies/crypto/funding-rate-basis.md).
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Write%20Python%20that%20simulates%20a%20constant-product%20AMM%20liquidity%20position%20over%20a%20random%20price%20path%3A%20track%20pool%20reserves%2C%20fees%20earned%20at%200.3%25%20per%20swap%20from%20simulated%20volume%2C%20impermanent%20loss%20vs%20holding%2C%20and%20net%20P%26L.%20Then%20explain%20when%20providing%20liquidity%20is%20profitable%20and%20how%20it%20resembles%20selling%20options.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Write%20Python%20that%20simulates%20a%20constant-product%20AMM%20liquidity%20position%20over%20a%20random%20price%20path%3A%20track%20pool%20reserves%2C%20fees%20earned%20at%200.3%25%20per%20swap%20from%20simulated%20volume%2C%20impermanent%20loss%20vs%20holding%2C%20and%20net%20P%26L.%20Then%20explain%20when%20providing%20liquidity%20is%20profitable%20and%20how%20it%20resembles%20selling%20options.)
 
 🧰 [defillama-skills](https://quants.md/skills/defillama-skills/) (TVL, yields, fees) · [DexPaprika MCP](https://quants.md/mcps/dexpaprika-mcp/) (pools and DEX trades) on quants.md
 

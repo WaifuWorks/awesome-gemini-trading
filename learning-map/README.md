@@ -41,7 +41,7 @@ flowchart TD
 
 **Read:** [Strategy families at a glance](../strategies/README.md#families-at-a-glance) · [The 12 backtesting pitfalls](../backtesting/pitfalls.md) (skim) · [Glossary](../glossary.md)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20brand%20new%20to%20quantitative%20trading.%20In%20under%20600%20words%20explain%3A%20what%20systematic%20trading%20is%2C%20what%20an%20%22edge%22%20is%2C%20why%20most%20retail%20traders%20lose%20money%2C%20and%20the%205%20most%20important%20habits%20of%20people%20who%20survive%20long%20enough%20to%20get%20good.%20Use%20plain%20English%20and%20one%20analogy.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%27m%20brand%20new%20to%20quantitative%20trading.%20In%20under%20600%20words%20explain%3A%20what%20systematic%20trading%20is%2C%20what%20an%20%22edge%22%20is%2C%20why%20most%20retail%20traders%20lose%20money%2C%20and%20the%205%20most%20important%20habits%20of%20people%20who%20survive%20long%20enough%20to%20get%20good.%20Use%20plain%20English%20and%20one%20analogy.)
 
 ✅ **Checkpoint:** you can explain, in two sentences, why a strategy that made 40% a year in a backtest is probably not going to make 40% a year live.
 
@@ -64,7 +64,7 @@ flowchart TD
 
 Optional deeper: [time series](../foundations/time-series.md) · [machine learning](../foundations/machine-learning.md) · [options maths](../foundations/options-math.md) · [all 94 formulas in 3D](https://hft.md/formulas/)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Be%20my%20probability%20tutor%20for%20trading.%20Give%20me%2010%20short%20problems%20that%20build%20from%20coin%20flips%20to%20expected%20value%20of%20a%20trade%20with%20costs%2C%20to%20variance%20of%20a%20portfolio%20of%20two%20correlated%20assets.%20Give%20one%20problem%20at%20a%20time%2C%20wait%20for%20my%20answer%2C%20then%20explain%20the%20solution%20and%20the%20trading%20intuition.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Be%20my%20probability%20tutor%20for%20trading.%20Give%20me%2010%20short%20problems%20that%20build%20from%20coin%20flips%20to%20expected%20value%20of%20a%20trade%20with%20costs%2C%20to%20variance%20of%20a%20portfolio%20of%20two%20correlated%20assets.%20Give%20one%20problem%20at%20a%20time%2C%20wait%20for%20my%20answer%2C%20then%20explain%20the%20solution%20and%20the%20trading%20intuition.)
 
 ✅ **Checkpoint:** you can compute the expected value of a bet, explain why volatility scales with √time, and say what a t-stat of 1.0 vs 3.0 means.
 
@@ -79,7 +79,7 @@ Optional deeper: [time series](../foundations/time-series.md) · [machine learni
 - Free data: [data sources](../tools/data-sources.md) · Brokers/APIs: [brokers & APIs](../tools/brokers-and-apis.md)
 - Set up Python: [code/README.md](../code/README.md)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Write%20a%20beginner-friendly%20Python%20script%20using%20yfinance%20and%20pandas%20that%20downloads%2010%20years%20of%20daily%20prices%20for%20SPY%2C%20TLT%20and%20GLD%2C%20computes%20daily%20simple%20and%20log%20returns%2C%20annualised%20volatility%2C%20the%20correlation%20matrix%20and%20the%20max%20drawdown%20of%20each%2C%20and%20prints%20a%20tidy%20table.%20Explain%20each%20line%20in%20a%20comment.%20Then%20list%205%20data%20traps%20%28adjustments%2C%20gaps%2C%20survivorship...%29%20I%20should%20watch%20for.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Write%20a%20beginner-friendly%20Python%20script%20using%20yfinance%20and%20pandas%20that%20downloads%2010%20years%20of%20daily%20prices%20for%20SPY%2C%20TLT%20and%20GLD%2C%20computes%20daily%20simple%20and%20log%20returns%2C%20annualised%20volatility%2C%20the%20correlation%20matrix%20and%20the%20max%20drawdown%20of%20each%2C%20and%20prints%20a%20tidy%20table.%20Explain%20each%20line%20in%20a%20comment.%20Then%20list%205%20data%20traps%20%28adjustments%2C%20gaps%2C%20survivorship...%29%20I%20should%20watch%20for.)
 
 ✅ **Checkpoint:** you can download prices, compute returns, volatility, correlation and drawdown, and you know why using unadjusted prices breaks a backtest.
 
@@ -100,7 +100,7 @@ Study these six first (they cover most families):
 
 Then browse the [full library of 44](../strategies/README.md). Run the code for any that has ✅.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Explain%20the%20difference%20between%20risk-premium%20strategies%20%28you%20get%20paid%20for%20bearing%20a%20risk%29%2C%20behavioural%20anomalies%20%28you%20exploit%20others%27%20mistakes%29%20and%20structural%20edges%20%28you%20get%20paid%20for%20providing%20a%20service%20like%20liquidity%29.%20Give%203%20examples%20of%20each%20from%20quant%20trading%2C%20and%20for%20each%20explain%20what%20would%20make%20the%20edge%20disappear.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Explain%20the%20difference%20between%20risk-premium%20strategies%20%28you%20get%20paid%20for%20bearing%20a%20risk%29%2C%20behavioural%20anomalies%20%28you%20exploit%20others%27%20mistakes%29%20and%20structural%20edges%20%28you%20get%20paid%20for%20providing%20a%20service%20like%20liquidity%29.%20Give%203%20examples%20of%20each%20from%20quant%20trading%2C%20and%20for%20each%20explain%20what%20would%20make%20the%20edge%20disappear.)
 
 ✅ **Checkpoint:** for any strategy page you can say who is on the other side of the trade and why they're willing to lose.
 
@@ -115,7 +115,7 @@ Then browse the [full library of 44](../strategies/README.md). Run the code for 
 - Maths: [Lesson 09 · Bias–variance](https://hft.md/learn/bias-variance/) (why overfitting happens)
 - Claude Code: [/backtest](https://quants.md/commands/backtest/) · [/walkforward](https://quants.md/commands/walkforward/) · [backtest-skeptic agent](https://quants.md/agents/backtest-skeptic/) on quants.md
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27ll%20paste%20a%20backtest%20result%20and%20my%20code.%20Act%20as%20a%20hostile%20reviewer%20at%20a%20quant%20fund.%20Check%20for%20look-ahead%20bias%2C%20survivorship%20bias%2C%20unrealistic%20fills%2C%20missing%20costs%2C%20data-snooping%20and%20too-short%20samples.%20Give%20me%20a%20verdict%20%28pass%20%2F%20fix%20%2F%20reject%29%20and%20the%203%20tests%20I%20must%20run%20next.%20Wait%20for%20me%20to%20paste.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%27ll%20paste%20a%20backtest%20result%20and%20my%20code.%20Act%20as%20a%20hostile%20reviewer%20at%20a%20quant%20fund.%20Check%20for%20look-ahead%20bias%2C%20survivorship%20bias%2C%20unrealistic%20fills%2C%20missing%20costs%2C%20data-snooping%20and%20too-short%20samples.%20Give%20me%20a%20verdict%20%28pass%20%2F%20fix%20%2F%20reject%29%20and%20the%203%20tests%20I%20must%20run%20next.%20Wait%20for%20me%20to%20paste.)
 
 ✅ **Checkpoint:** you can list 8 ways a backtest lies, and your own backtests use next-bar execution, costs and a hold-out.
 
@@ -129,7 +129,7 @@ Then browse the [full library of 44](../strategies/README.md). Run the code for 
 - Maths: [Lesson 20 · Kelly](https://hft.md/learn/kelly/) · [risk of ruin](https://hft.md/formulas/risk/risk-of-ruin/) · [how elite funds survive crashes](https://hft.md/crash/)
 - Run: `python code/strategies/volatility_targeting.py --synthetic`
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=My%20account%20is%20%2410%2C000.%20Teach%20me%20fixed-fractional%20sizing%2C%20volatility-based%20sizing%20and%20half-Kelly%20with%20a%20worked%20numeric%20example%20for%20a%20strategy%20with%20a%2055%25%20win%20rate%2C%20average%20win%201.2R%20and%20average%20loss%201R.%20Show%20the%20risk%20of%20a%2030%25%20drawdown%20under%20each%2C%20and%20recommend%20a%20sane%20default%20for%20a%20beginner.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=My%20account%20is%20%2410%2C000.%20Teach%20me%20fixed-fractional%20sizing%2C%20volatility-based%20sizing%20and%20half-Kelly%20with%20a%20worked%20numeric%20example%20for%20a%20strategy%20with%20a%2055%25%20win%20rate%2C%20average%20win%201.2R%20and%20average%20loss%201R.%20Show%20the%20risk%20of%20a%2030%25%20drawdown%20under%20each%2C%20and%20recommend%20a%20sane%20default%20for%20a%20beginner.)
 
 ✅ **Checkpoint:** you know your max loss per trade, per day and in total before placing anything, and why full Kelly is too aggressive.
 
@@ -144,7 +144,11 @@ Then browse the [full library of 44](../strategies/README.md). Run the code for 
 - Install guardrails **before** connecting any broker: [guardrails](../gemini/guardrails.md)
 - Drop the [CLAUDE.md template](../gemini/templates/AGENTS.md) into your project
 
-[![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20claude%2Fworkflows.md.%20Then%20take%20me%20through%20workflow%201%20%28idea%20to%20spec%29%20for%20a%20simple%20trend-following%20idea%20on%20SPY%2C%20TLT%20and%20GLD.%20Ask%20me%20one%20question%20at%20a%20time%2C%20write%20the%20spec%20to%20my-strategy-spec.md%2C%20and%20then%20implement%20and%20run%20the%20backtest%20in%20a%20new%20file%20using%20code%2Fqtlib.py.&repo=RitOnchain%2Fawesome-claude-trading)
+[![Run in Antigravity](https://img.shields.io/badge/Run_in_Antigravity-→-191919?style=for-the-badge&logo=googlegemini&logoColor=4285F4)](../gemini/getting-started.md)
+
+```bash
+agy "Read gemini/workflows.md. Then take me through workflow 1 (idea to spec) for a simple trend-following idea on SPY, TLT and GLD. Ask me one question at a time, write the spec to my-strategy-spec.md, and then implement and run the backtest in a new file using code/qtlib.py."
+```
 
 ✅ **Checkpoint:** you've turned a one-line idea into a written spec, a backtest with a hold-out, and a skeptic review, all inside Claude Code.
 
@@ -159,7 +163,7 @@ Then browse the [full library of 44](../strategies/README.md). Run the code for 
 - Go live with a size so small the outcome doesn't matter emotionally. Scale only when live matches paper.
 - Keep the hooks on: [paper-only-guard](https://quants.md/hooks/paper-only-guard/), [max-order-size](https://quants.md/hooks/max-order-size/), [trade-audit-log](https://quants.md/hooks/trade-audit-log/).
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Write%20me%20a%20paper-trading%20to%20live-trading%20graduation%20checklist%20for%20a%20systematic%20strategy%3A%20what%20to%20measure%20during%20paper%20trading%2C%20minimum%20sample%20size%2C%20which%20differences%20vs%20the%20backtest%20are%20acceptable%2C%20kill-switch%20rules%2C%20and%20the%20exact%20conditions%20under%20which%20I%27m%20allowed%20to%20double%20my%20size.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Write%20me%20a%20paper-trading%20to%20live-trading%20graduation%20checklist%20for%20a%20systematic%20strategy%3A%20what%20to%20measure%20during%20paper%20trading%2C%20minimum%20sample%20size%2C%20which%20differences%20vs%20the%20backtest%20are%20acceptable%2C%20kill-switch%20rules%2C%20and%20the%20exact%20conditions%20under%20which%20I%27m%20allowed%20to%20double%20my%20size.)
 
 ✅ **Checkpoint:** you have written exit criteria (when to stop the strategy) **before** going live.
 

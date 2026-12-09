@@ -36,7 +36,7 @@ For a spread that follows sₜ = φ·sₜ₋₁ + ε, the **half-life** (time fo
 
 📘 [Mean-reversion half-life](https://hft.md/formulas/time-series/mean-reversion-half-life/)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=Write%20Python%20that%20takes%20two%20price%20series%2C%20builds%20a%20log-price%20spread%20with%20a%20rolling%20hedge%20ratio%2C%20tests%20it%20for%20stationarity%20with%20an%20ADF%20test%2C%20estimates%20the%20AR%281%29%20coefficient%20and%20half-life%2C%20and%20tells%20me%20in%20plain%20English%20whether%20it%27s%20tradeable%20as%20a%20pair.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Write%20Python%20that%20takes%20two%20price%20series%2C%20builds%20a%20log-price%20spread%20with%20a%20rolling%20hedge%20ratio%2C%20tests%20it%20for%20stationarity%20with%20an%20ADF%20test%2C%20estimates%20the%20AR%281%29%20coefficient%20and%20half-life%2C%20and%20tells%20me%20in%20plain%20English%20whether%20it%27s%20tradeable%20as%20a%20pair.)
 
 ## Volatility clustering
 
@@ -51,7 +51,7 @@ Calm periods follow calm, wild follow wild. That's why recent volatility predict
 
 Most statistics assume the process doesn't change over time. Prices aren't stationary; returns roughly are; spreads may or may not be. Markets also change **regimes** (low-rate vs high-rate eras, pre/post decimalisation). Results from one regime may not carry over.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Explain%20stationarity%2C%20regimes%20and%20structural%20breaks%20to%20me%20as%20a%20trader%2C%20with%203%20historical%20examples%20where%20a%20strategy%20stopped%20working%20because%20the%20regime%20changed.%20Then%20show%20me%20Python%20to%20detect%20a%20structural%20break%20in%20a%20strategy%27s%20returns.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Explain%20stationarity%2C%20regimes%20and%20structural%20breaks%20to%20me%20as%20a%20trader%2C%20with%203%20historical%20examples%20where%20a%20strategy%20stopped%20working%20because%20the%20regime%20changed.%20Then%20show%20me%20Python%20to%20detect%20a%20structural%20break%20in%20a%20strategy%27s%20returns.)
 
 ---
 

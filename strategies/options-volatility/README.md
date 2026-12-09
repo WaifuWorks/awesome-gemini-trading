@@ -10,7 +10,7 @@ Harvesting volatility and correlation premia.
 | [VIX futures basis](vix-futures-basis.md) | Trade the gap between VIX futures and the spot VIX. | 🔴 Advanced | — |
 | [Dispersion trading](dispersion-trading.md) | Sell index volatility, buy single-stock volatility: a bet on correlation. | 🔴 Advanced | — |
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20learning%20quant%20trading.%20Here%20is%20a%20list%20of%20Options%20%26%20volatility%20strategies%3A%20Volatility%20risk%20premium%20%28put%20writing%29%3B%20VIX%20futures%20basis%3B%20Dispersion%20trading.%20Explain%20in%20simple%20words%20what%20family%20each%20belongs%20to%20%28momentum%2C%20value%2C%20carry%2C%20risk%20premium%2C%20arbitrage%2C%20seasonal%29%2C%20which%20two%20a%20beginner%20should%20study%20first%20and%20why%2C%20and%20give%20me%20a%202-week%20study%20plan.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%27m%20learning%20quant%20trading.%20Here%20is%20a%20list%20of%20Options%20%26%20volatility%20strategies%3A%20Volatility%20risk%20premium%20%28put%20writing%29%3B%20VIX%20futures%20basis%3B%20Dispersion%20trading.%20Explain%20in%20simple%20words%20what%20family%20each%20belongs%20to%20%28momentum%2C%20value%2C%20carry%2C%20risk%20premium%2C%20arbitrage%2C%20seasonal%29%2C%20which%20two%20a%20beginner%20should%20study%20first%20and%20why%2C%20and%20give%20me%20a%202-week%20study%20plan.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

@@ -33,7 +33,7 @@ Expected value per $1 contract bought at price q when you believe probability p:
 
 Strategy page: [Prediction-market mispricing](../strategies/market-microstructure/prediction-market-mispricing.md)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Be%20my%20forecasting%20coach%20for%20prediction%20markets.%20Give%20me%20a%20forecasting%20worksheet%3A%20base%20rate%2C%20key%20evidence%20for%20and%20against%2C%20my%20probability%2C%20the%20market%20price%2C%20edge%20after%20a%202%25%20fee%2C%20and%20quarter-Kelly%20size%20for%20a%20%241%2C000%20bankroll.%20Then%20walk%20me%20through%20it%20with%20a%20hypothetical%20event%20of%20your%20choice%20and%20score%20my%20calibration%20over%205%20practice%20questions.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Be%20my%20forecasting%20coach%20for%20prediction%20markets.%20Give%20me%20a%20forecasting%20worksheet%3A%20base%20rate%2C%20key%20evidence%20for%20and%20against%2C%20my%20probability%2C%20the%20market%20price%2C%20edge%20after%20a%202%25%20fee%2C%20and%20quarter-Kelly%20size%20for%20a%20%241%2C000%20bankroll.%20Then%20walk%20me%20through%20it%20with%20a%20hypothetical%20event%20of%20your%20choice%20and%20score%20my%20calibration%20over%205%20practice%20questions.)
 
 > [!CAUTION]
 > Check that prediction markets are legal where you live. Never trade on information you're not allowed to use.

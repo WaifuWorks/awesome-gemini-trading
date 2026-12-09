@@ -35,7 +35,7 @@ So the time to “prove” an edge is roughly **(2 / Sharpe)² years**. A t-stat
 
 📘 [Lesson 07 · Confidence intervals](https://hft.md/learn/confidence-intervals/) · [Standard error](https://hft.md/formulas/statistics/standard-error/) · [t-statistic](https://hft.md/formulas/statistics/t-statistic/) · [√n rule](https://hft.md/formulas/statistics/sqrt-n-rule/) · [p-value](https://hft.md/formulas/statistics/p-value/)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=My%20strategy%20has%20an%20annualised%20Sharpe%20of%200.8%20over%206%20years%20of%20daily%20data.%20Compute%20its%20approximate%20t-stat%2C%20a%2095%25%20confidence%20interval%20for%20the%20Sharpe%2C%20and%20explain%20whether%20I%20should%20trust%20it.%20Then%20explain%20how%20the%20answer%20changes%20if%20I%20tested%2050%20variations%20before%20picking%20this%20one.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=My%20strategy%20has%20an%20annualised%20Sharpe%20of%200.8%20over%206%20years%20of%20daily%20data.%20Compute%20its%20approximate%20t-stat%2C%20a%2095%25%20confidence%20interval%20for%20the%20Sharpe%2C%20and%20explain%20whether%20I%20should%20trust%20it.%20Then%20explain%20how%20the%20answer%20changes%20if%20I%20tested%2050%20variations%20before%20picking%20this%20one.)
 
 ---
 
@@ -65,7 +65,7 @@ y = α + β·x + ε
 
 📘 [Lesson 10 · Regression](https://hft.md/learn/regression/) · [OLS slope](https://hft.md/formulas/regression/ols-slope/) · [R²](https://hft.md/formulas/regression/r-squared/) · [Lesson 13 · Econometrics](https://hft.md/learn/econometrics/)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=Write%20Python%20that%20regresses%20my%20strategy%27s%20daily%20returns%20on%20the%20S%26P%20500%20%28SPY%29%20returns%20using%20statsmodels%2C%20reports%20alpha%20%28annualised%29%2C%20beta%2C%20their%20t-stats%20and%20R%C2%B2%2C%20and%20explains%20in%20plain%20English%20whether%20the%20strategy%20has%20real%20alpha%20or%20is%20just%20leveraged%20market%20exposure.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Write%20Python%20that%20regresses%20my%20strategy%27s%20daily%20returns%20on%20the%20S%26P%20500%20%28SPY%29%20returns%20using%20statsmodels%2C%20reports%20alpha%20%28annualised%29%2C%20beta%2C%20their%20t-stats%20and%20R%C2%B2%2C%20and%20explains%20in%20plain%20English%20whether%20the%20strategy%20has%20real%20alpha%20or%20is%20just%20leveraged%20market%20exposure.)
 
 ---
 

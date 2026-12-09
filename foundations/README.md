@@ -1,6 +1,6 @@
 # 🧮 Foundations
 
-The maths behind every strategy in this repo, explained for traders, not mathematicians. Each page gives you the **intuition**, the **one formula that matters**, **why a trader cares**, a link to the **interactive 3D version on [hft.md](https://hft.md)**, and an **Ask Claude** button to drill it.
+The maths behind every strategy in this repo, explained for traders, not mathematicians. Each page gives you the **intuition**, the **one formula that matters**, **why a trader cares**, a link to the **interactive 3D version on [hft.md](https://hft.md)**, and an **Ask Gemini** button to drill it.
 
 | Page | Covers | Interactive |
 |---|---|---|
@@ -13,7 +13,7 @@ The maths behind every strategy in this repo, explained for traders, not mathema
 > [!TIP]
 > Prefer reading books? hft.md's **[Quant shelf](https://hft.md/quant-books/)** has 216 maths and quant books arranged as a reading map. You can even give the whole shelf to Claude in one link: **[hft.md/books/llms](https://hft.md/books/llms/)**.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20want%20to%20learn%20the%20maths%20for%20quantitative%20trading.%20Ask%20me%205%20diagnostic%20questions%20%28one%20at%20a%20time%29%20covering%20algebra%2C%20probability%2C%20statistics%2C%20linear%20algebra%20and%20calculus.%20Based%20on%20my%20answers%20tell%20me%20exactly%20which%20topics%20I%20can%20skip%20and%20which%20I%20must%20study%20first%2C%20with%20a%203-week%20plan.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%20want%20to%20learn%20the%20maths%20for%20quantitative%20trading.%20Ask%20me%205%20diagnostic%20questions%20%28one%20at%20a%20time%29%20covering%20algebra%2C%20probability%2C%20statistics%2C%20linear%20algebra%20and%20calculus.%20Based%20on%20my%20answers%20tell%20me%20exactly%20which%20topics%20I%20can%20skip%20and%20which%20I%20must%20study%20first%2C%20with%20a%203-week%20plan.)
 
 ## The cheat sheet
 

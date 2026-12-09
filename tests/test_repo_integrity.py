@@ -75,6 +75,30 @@ def test_zero_broken_internal_markdown_links() -> None:
     assert not broken, f"Found {len(broken)} broken internal links:\n" + "\n".join(broken[:25])
 
 
+def test_zero_claude_ai_links_or_buttons() -> None:
+    offenders: list[str] = []
+    for md_file in REPO_ROOT.rglob("*.md"):
+        if ".git" in md_file.parts:
+            continue
+        text = md_file.read_text(encoding="utf-8", errors="ignore")
+        for lineno, line in enumerate(text.splitlines(), start=1):
+            if any(
+                needle in line
+                for needle in (
+                    "claude.ai",
+                    "Ask Claude",
+                    "Ask_Claude",
+                    "Open in Claude Code",
+                    "Open_in_Claude_Code",
+                )
+            ):
+                offenders.append(f"{md_file.relative_to(REPO_ROOT)}:{lineno}")
+
+    assert not offenders, (
+        f"Found {len(offenders)} legacy Claude links/buttons:\n" + "\n".join(offenders[:25])
+    )
+
+
 def test_gemini_research_module_structured_critique(tmp_path: Path) -> None:
     import gemini_research
 

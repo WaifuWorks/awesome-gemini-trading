@@ -20,7 +20,11 @@ python code/strategies/time_series_momentum.py --synthetic
 
 Then try real data (downloads from Yahoo Finance): `python code/strategies/time_series_momentum.py`
 
-[![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Run%20every%20script%20in%20code%2Fstrategies%20with%20--synthetic%2C%20collect%20the%20full-sample%20net%20Sharpe%20and%20max%20drawdown%20of%20each%20into%20one%20table%2C%20and%20explain%20why%20results%20on%20random%20data%20should%20be%20close%20to%20zero.%20Then%20pick%20the%20script%20that%20looks%20best%20on%20random%20data%20and%20check%20whether%20that%27s%20a%20bug%20or%20chance.&repo=RitOnchain%2Fawesome-claude-trading)
+[![Run in Antigravity](https://img.shields.io/badge/Run_in_Antigravity-→-191919?style=for-the-badge&logo=googlegemini&logoColor=4285F4)](../gemini/getting-started.md)
+
+```bash
+agy "Run every script in code/strategies with --synthetic, collect the full-sample net Sharpe and max drawdown of each into one table, and explain why results on random data should be close to zero. Then pick the script that looks best on random data and check whether that's a bug or chance."
+```
 
 ## The scripts
 

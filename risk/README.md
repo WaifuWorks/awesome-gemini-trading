@@ -20,7 +20,7 @@
 
 🧰 Claude Code tools on quants.md: [position-sizing skill](https://quants.md/skills/position-sizing/) · [/position-size](https://quants.md/commands/position-size/) · [/risk-report](https://quants.md/commands/risk-report/) · [pre-trade-checker agent](https://quants.md/agents/pre-trade-checker/)
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Write%20me%20a%20one-page%20personal%20risk%20policy%20for%20systematic%20trading%20with%20a%20%2425%2C000%20account%3A%20max%20risk%20per%20trade%2C%20per%20day%2C%20per%20week%2C%20max%20portfolio%20leverage%2C%20max%20position%20size%2C%20max%20correlated%20exposure%2C%20kill-switch%20rules%20and%20a%20review%20schedule.%20Explain%20the%20reason%20for%20each%20number%20and%20keep%20it%20conservative.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=Write%20me%20a%20one-page%20personal%20risk%20policy%20for%20systematic%20trading%20with%20a%20%2425%2C000%20account%3A%20max%20risk%20per%20trade%2C%20per%20day%2C%20per%20week%2C%20max%20portfolio%20leverage%2C%20max%20position%20size%2C%20max%20correlated%20exposure%2C%20kill-switch%20rules%20and%20a%20review%20schedule.%20Explain%20the%20reason%20for%20each%20number%20and%20keep%20it%20conservative.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

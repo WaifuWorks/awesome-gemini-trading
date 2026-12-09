@@ -45,9 +45,9 @@ A free, open-source **course + toolkit** that takes you from "what is a Sharpe r
 - **Gemini research CLI**: `code/gemini_research.py` using the `google-genai` Interactions API for structured hostile critiques, multimodal filing analysis, and grounded catalyst briefs
 
 > [!TIP]
-> Every **Ask Claude** button opens [claude.ai](https://claude.ai) with a ready-made prompt. Read it, tweak it, press enter. Every **Open in Claude Code** button opens this repo in Claude Code with the task prefilled.
+> Every **Ask Gemini** button opens [Google AI Studio](https://aistudio.google.com) with a ready-made prompt. Read it, tweak it, press enter. Every **Run in Antigravity** section includes a ready-to-copy `agy` CLI command you can run directly in this repo.
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20just%20found%20the%20GitHub%20repo%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%20.%20Read%20its%20README%20and%20learning%20map%2C%20then%20ask%20me%204%20quick%20questions%20%28my%20maths%20level%2C%20coding%20level%2C%20markets%20I%20care%20about%2C%20hours%20per%20week%29%20one%20at%20a%20time.%20Based%20on%20my%20answers%2C%20build%20me%20a%20personalised%20week-by-week%20learning%20plan%20that%20links%20to%20the%20exact%20pages%20of%20the%20repo%20and%20to%20hft.md%20lessons.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%20just%20found%20the%20GitHub%20repo%20https%3A%2F%2Fgithub.com%2FWaifuWorks%2Fawesome-gemini-trading%20.%20Read%20its%20README%20and%20learning%20map%2C%20then%20ask%20me%204%20quick%20questions%20%28my%20maths%20level%2C%20coding%20level%2C%20markets%20I%20care%20about%2C%20hours%20per%20week%29%20one%20at%20a%20time.%20Based%20on%20my%20answers%2C%20build%20me%20a%20personalised%20week-by-week%20learning%20plan%20that%20links%20to%20the%20exact%20pages%20of%20the%20repo%20and%20to%20hft.md%20lessons.)
 
 ---
 
@@ -62,9 +62,13 @@ A free, open-source **course + toolkit** that takes you from "what is a Sharpe r
 | 🎯 **Preparing for quant interviews** | [Interview prep](interview-prep/README.md) | [hft.md question bank](https://hft.md/questions/) |
 | 🪙 **Crypto / on-chain native** | [On-chain quant](onchain/README.md) | [Crypto strategies](strategies/crypto/README.md) |
 
-[![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20README.md%20and%20learning-map%2FREADME.md.%20Then%20run%20python%20code%2Fstrategies%2Ftime_series_momentum.py%20--synthetic%20and%20walk%20me%20through%20what%20the%20code%20does%20line%20by%20line%2C%20as%20my%20personal%20quant%20tutor.%20Keep%20explanations%20short%20and%20ask%20me%20a%20question%20after%20each%20step.&repo=RitOnchain%2Fawesome-claude-trading)
+[![Run in Antigravity](https://img.shields.io/badge/Run_in_Antigravity-→-191919?style=for-the-badge&logo=googlegemini&logoColor=4285F4)](gemini/getting-started.md)
 
-<sub>☝️ Opens this whole repo in Claude Code with a tutor prompt. Claude can read every page and run every script.</sub>
+```bash
+agy "Read README.md and learning-map/README.md. Then run python code/strategies/time_series_momentum.py --synthetic and walk me through what the code does line by line, as my personal quant tutor. Keep explanations short and ask me a question after each step."
+```
+
+<sub>☝️ Clone this repo and run the command above in Antigravity (`agy`). Antigravity can read every page and run every script.</sub>
 
 ---
 

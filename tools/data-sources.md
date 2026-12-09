@@ -64,7 +64,7 @@ See [on-chain data](../onchain/onchain-data.md) for what's worth measuring.
 - [ ] Point-in-time: fundamentals/macro as known **then**, not as revised later
 - [ ] Spot-checked: plot it, look for spikes and flat lines
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20want%20to%20build%20a%20clean%20daily%20dataset%20for%20backtesting%20US%20equity%20strategies%20on%20a%20zero%20budget.%20Walk%20me%20through%20the%20best%20free%20sources%2C%20how%20to%20handle%20survivorship%20bias%2C%20splits%2C%20dividends%20and%20delistings%2C%20how%20to%20store%20it%20%28parquet%20%2B%20DuckDB%29%2C%20and%20give%20me%20Python%20to%20download%2C%20validate%20and%20cache%20it.)
+[![Ask Gemini](https://img.shields.io/badge/Ask_Gemini-→-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/prompts/new_chat?prompt=I%20want%20to%20build%20a%20clean%20daily%20dataset%20for%20backtesting%20US%20equity%20strategies%20on%20a%20zero%20budget.%20Walk%20me%20through%20the%20best%20free%20sources%2C%20how%20to%20handle%20survivorship%20bias%2C%20splits%2C%20dividends%20and%20delistings%2C%20how%20to%20store%20it%20%28parquet%20%2B%20DuckDB%29%2C%20and%20give%20me%20Python%20to%20download%2C%20validate%20and%20cache%20it.)
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  

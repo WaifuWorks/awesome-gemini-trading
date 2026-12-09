@@ -11,9 +11,9 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-claude-trading)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-claude-trading/stargazers)
-[![Strategies](https://img.shields.io/badge/strategies-44-D97757?style=flat-square)](strategies/README.md)
-[![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](code/README.md)
-[![Prompts](https://img.shields.io/badge/Claude_prompts-100-D97757?style=flat-square&logo=claude&logoColor=white)](claude/prompts.md)
+[![Strategies](https://img.shields.io/badge/strategies-44-4285F4?style=flat-square)](strategies/README.md)
+[![Backtests](https://img.shields.io/badge/runnable_backtests-13-4285F4?style=flat-square&logo=python&logoColor=white)](code/README.md)
+[![Gemini](https://img.shields.io/badge/Gemini_+_Antigravity-ready-4285F4?style=flat-square&logo=googlegemini&logoColor=white)](gemini/README.md)
 [![License](https://img.shields.io/badge/license-MIT_%2B_CC_BY_4.0-1F1E1D?style=flat-square)](LICENSE)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
@@ -23,7 +23,7 @@
 **[🗺️ Learning map](learning-map/README.md)** &nbsp;·&nbsp;
 **[📈 Strategies](strategies/README.md)** &nbsp;·&nbsp;
 **[🧪 Code](code/README.md)** &nbsp;·&nbsp;
-**[🤖 Claude](claude/README.md)** &nbsp;·&nbsp;
+**[🤖 Gemini](gemini/README.md)** &nbsp;·&nbsp;
 **[🧯 Backtesting](backtesting/README.md)** &nbsp;·&nbsp;
 **[🪙 On-chain](onchain/README.md)** &nbsp;·&nbsp;
 **[🎯 Interviews](interview-prep/README.md)**
@@ -36,15 +36,13 @@
 
 ## ⚡ What is this?
 
-A free, open-source **course + toolkit** that takes you from “what is a Sharpe ratio?” to designing, testing and safely running systematic trading strategies, **inside GitHub**, with **Claude** one click away on every page.
+A free, open-source **course + toolkit** that takes you from "what is a Sharpe ratio?" to designing, testing, and safely running systematic trading strategies with **Gemini**, **Gemini CLI**, and **Antigravity**. Ported from [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) (MIT / CC BY 4.0) with Gemini-native multimodal research, Google Search grounding, and structured Python tooling.
 
-- 🗺️ **A learning map** with 7 stages, a 30-day plan and checkpoints so you always know what to learn next
-- 📈 **44 strategies** from published research, rewritten in plain English: idea → why → rules → how it fails → original paper
-- 🧪 **13 runnable Python backtests** with no look-ahead, real costs and a hold-out (they even run offline)
-- 🤖 **Claude for trading**: prompts, workflows, Claude Code setup, MCP servers, skills, agents and guardrails
-- 🧯 **Honest backtesting and risk**: the stuff that keeps you from fooling yourself and blowing up
-- 🪙 **On-chain & crypto quant**: funding, basis, AMMs, MEV, prediction markets
-- 📘 **The maths in interactive 3D** on **[hft.md](https://hft.md)**, linked exactly where you need it
+- **A learning map** with 7 stages, a 30-day plan, and checkpoints
+- **44 strategies** from published research rewritten in plain English: idea -> why -> rules -> how it fails -> original paper
+- **13 runnable Python backtests** (`code/qtlib.py`) with no look-ahead, real costs, and hold-out splits (plus `--synthetic` offline mode)
+- **Gemini & Antigravity for trading**: `AGENTS.md`, `GEMINI.md`, `.agents/workflows/`, `.gemini/commands/`, multimodal 10-K/earnings/chart research, Google Search grounding, MCP servers, and guardrails
+- **Gemini research CLI**: `code/gemini_research.py` using the `google-genai` Interactions API for structured hostile critiques, multimodal filing analysis, and grounded catalyst briefs
 
 > [!TIP]
 > Every **Ask Claude** button opens [claude.ai](https://claude.ai) with a ready-made prompt. Read it, tweak it, press enter. Every **Open in Claude Code** button opens this repo in Claude Code with the task prefilled.
@@ -60,7 +58,7 @@ A free, open-source **course + toolkit** that takes you from “what is a Sharpe
 | 🌱 **Total beginner** | [Learning map → Stage 0](learning-map/README.md#stage-0--orientation-day-1) | [30-day plan](learning-map/30-day-plan.md) |
 | 🧑‍💻 **A coder new to markets** | [Foundations](foundations/README.md) | [Run your first backtest](code/README.md) |
 | 📊 **A trader new to quant** | [Strategy library](strategies/README.md) | [Backtesting pitfalls](backtesting/pitfalls.md) |
-| 🤖 **Here for Claude + trading** | [Claude for trading](claude/README.md) | [Claude Code setup](claude/getting-started.md) |
+| 🤖 **Here for Gemini + trading** | [Gemini for trading](gemini/README.md) | [Gemini & Antigravity setup](gemini/getting-started.md) |
 | 🎯 **Preparing for quant interviews** | [Interview prep](interview-prep/README.md) | [hft.md question bank](https://hft.md/questions/) |
 | 🪙 **Crypto / on-chain native** | [On-chain quant](onchain/README.md) | [Crypto strategies](strategies/crypto/README.md) |
 
@@ -79,7 +77,7 @@ flowchart LR
     C --> D[3 · Strategies<br/>44 ideas]
     D --> E[4 · Backtesting<br/>without lying]
     E --> F[5 · Risk &<br/>position sizing]
-    F --> G[6 · Claude Code<br/>research desk]
+    F --> G[6 · Gemini & Antigravity<br/>research desk]
     G --> H[7 · Paper → live<br/>with guardrails]
     B -.-> I[🎯 Interview prep]
     D -.-> J[🪙 On-chain quant]
@@ -108,11 +106,11 @@ Full details, checkpoints and links: **[🗺️ learning-map/README.md](learning
 - [Backtesting](backtesting/README.md): [the 12 pitfalls](backtesting/pitfalls.md) · [metrics that matter](backtesting/metrics.md) · [pre-flight checklist](backtesting/checklist.md)
 - [Risk](risk/README.md): [position sizing](risk/position-sizing.md) · [Kelly criterion](risk/kelly.md) · [drawdowns & crashes](risk/drawdowns-and-crashes.md)
 
-### 🤖 Claude for trading
-- [Overview](claude/README.md) · [Getting started with Claude Code](claude/getting-started.md) · [100 copy-paste prompts](claude/prompts.md)
-- [Research workflows](claude/workflows.md): idea → spec → backtest → walk-forward → paper → live
-- [MCP servers, skills & agents](claude/mcp-skills-agents.md) · [Safety guardrails](claude/guardrails.md) · [CLAUDE.md template](claude/templates/CLAUDE.md)
-- Built-in slash commands when you open this repo in Claude Code: `/learn` `/explain` `/backtest` `/quiz` `/critique`
+### 🤖 Gemini & Antigravity for trading
+- [Overview](gemini/README.md) · [Getting started](gemini/getting-started.md) · [Multimodal research (10-K PDFs, audio, charts)](gemini/multimodal-research.md) · [Google Search grounding & Deep Research](gemini/grounding-and-deep-research.md)
+- [100 copy-paste prompts](gemini/prompts.md) · [Research workflows](gemini/workflows.md) · [MCP servers, skills & agents](gemini/mcp-skills-agents.md) · [Safety guardrails](gemini/guardrails.md)
+- Templates: [AGENTS.md](gemini/templates/AGENTS.md) · [GEMINI.md](gemini/templates/GEMINI.md) · CLI helper: [`code/gemini_research.py`](code/gemini_research.py)
+- Built-in slash commands in Antigravity (`.agents/workflows/`) and Gemini CLI (`.gemini/commands/`): `/learn` `/explain` `/backtest` `/quiz` `/critique`
 
 ### 🪙 On-chain & crypto
 - [On-chain quant overview](onchain/README.md) · [DeFi & AMMs](onchain/defi-and-amms.md) · [On-chain data](onchain/onchain-data.md) · [Prediction markets](onchain/prediction-markets.md)
@@ -150,13 +148,13 @@ If this helped you, **star the repo** (it helps others find it) and **[follow @R
 
 Code: MIT. Written content: CC BY 4.0. Share it, remix it, just credit **@RitOnchain** with a link back. See [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.md). **Nothing here is financial advice.** Trading involves risk of loss; paper-trade first.
 
-<sub>Unofficial community project. Not affiliated with or endorsed by Anthropic. Claude and the Claude logo are trademarks of Anthropic, PBC.</sub>
+<sub>Unofficial community port of <a href="https://github.com/RitOnchain/awesome-claude-trading">RitOnchain/awesome-claude-trading</a> for Gemini and Antigravity. Not affiliated with or endorsed by Google or Anthropic.</sub>
 
 ---
 
 <div align="center">
 
-**[🗺️ Learning map](learning-map/README.md)** · **[🏠 Home](README.md)** · **[📈 Strategies](strategies/README.md)** · **[🤖 Claude for trading](claude/README.md)**
+**[🗺️ Learning map](learning-map/README.md)** · **[🏠 Home](README.md)** · **[📈 Strategies](strategies/README.md)** · **[🤖 Gemini for trading](gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

@@ -139,10 +139,10 @@ Then browse the [full library of 44](../strategies/README.md). Run the code for 
 
 **Goal:** use Claude Code as a research assistant without letting it hurt you.
 
-- [Getting started with Claude Code](../claude/getting-started.md) → [workflows](../claude/workflows.md) → [prompts](../claude/prompts.md)
-- Add data/broker tools: [MCP servers, skills & agents](../claude/mcp-skills-agents.md) (curated from [quants.md](https://quants.md))
-- Install guardrails **before** connecting any broker: [guardrails](../claude/guardrails.md)
-- Drop the [CLAUDE.md template](../claude/templates/CLAUDE.md) into your project
+- [Getting started with Claude Code](../gemini/getting-started.md) → [workflows](../gemini/workflows.md) → [prompts](../gemini/prompts.md)
+- Add data/broker tools: [MCP servers, skills & agents](../gemini/mcp-skills-agents.md) (curated from [quants.md](https://quants.md))
+- Install guardrails **before** connecting any broker: [guardrails](../gemini/guardrails.md)
+- Drop the [CLAUDE.md template](../gemini/templates/AGENTS.md) into your project
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20claude%2Fworkflows.md.%20Then%20take%20me%20through%20workflow%201%20%28idea%20to%20spec%29%20for%20a%20simple%20trend-following%20idea%20on%20SPY%2C%20TLT%20and%20GLD.%20Ask%20me%20one%20question%20at%20a%20time%2C%20write%20the%20spec%20to%20my-strategy-spec.md%2C%20and%20then%20implement%20and%20run%20the%20backtest%20in%20a%20new%20file%20using%20code%2Fqtlib.py.&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -181,7 +181,7 @@ Crypto native? → **[On-chain quant](../onchain/README.md)**: funding, basis, A
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

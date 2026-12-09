@@ -1,0 +1,9 @@
+description = "Interview-style quiz on any quant topic, one question at a time"
+prompt = """
+Quiz me on "{{args}}" (if empty, mix probability, statistics, risk, and strategies).
+
+- Source questions from `foundations/`, `risk/`, `backtesting/`, or `interview-prep/`.
+- Ask 8 questions from easy to hard, one at a time, waiting for each answer.
+- If I miss one, give a hint first, then the solution with intuition.
+- Keep score and list weak spots + exact repo pages and `hft.md` links to review at the end.
+"""

@@ -2,7 +2,7 @@
 
 # 🏦 Brokers & APIs for systematic traders
 
-Choose a broker for its **API**, **paper trading**, **costs** and **the markets you need**. Then connect it to Claude Code only after setting up [guardrails](../claude/guardrails.md).
+Choose a broker for its **API**, **paper trading**, **costs** and **the markets you need**. Then connect it to Claude Code only after setting up [guardrails](../gemini/guardrails.md).
 
 | Venue | Markets | Paper trading | Claude Code tools |
 |---|---|---|---|
@@ -43,7 +43,7 @@ All 24 venues with their MCP servers and skills: **[quants.md/brokers](https://q
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

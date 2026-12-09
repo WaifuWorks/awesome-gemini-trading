@@ -1,9 +1,9 @@
-# CLAUDE.md: trading research project template
+# AGENTS.md: trading research project template
 
 <!--
 Copy this file into the root of your own strategy-research project and edit the brackets.
 Template from awesome-claude-trading by @RitOnchain: https://github.com/RitOnchain/awesome-claude-trading
-More Claude Code components for traders: https://quants.md
+More Gemini / Antigravity components for traders: https://quants.md
 -->
 
 ## Project

@@ -5,7 +5,7 @@ A curated, opinionated list. Each entry gets one line on **when you'd use it**. 
 **Jump to:** [Backtesting](#backtesting--research-frameworks) · [Live trading & bots](#live-trading-engines--bots) · [Crypto](#crypto) · [Indicators](#indicators--technical-analysis) · [Performance & risk](#performance-risk--portfolio-analytics) · [Portfolio optimisation](#portfolio-optimisation) · [Pricing & derivatives](#pricing--derivatives) · [Data](#data-access) · [ML & AI](#machine-learning--ai) · [Time series](#time-series--statistics) · [Storage & compute](#storage--compute) · [Visualisation](#visualisation) · [AI agents](#ai-trading-agents)
 
 > [!TIP]
-> Looking for tools that plug straight into **Claude Code**? See [MCP servers, skills & agents](../claude/mcp-skills-agents.md) and the full catalogue on **[quants.md](https://quants.md)**. For 93 open-source “hedge fund in a repo” systems with licences and activity ratings, see **[hft.md/open-hf](https://hft.md/open-hf/)**.
+> Looking for tools that plug straight into **Claude Code**? See [MCP servers, skills & agents](../gemini/mcp-skills-agents.md) and the full catalogue on **[quants.md](https://quants.md)**. For 93 open-source “hedge fund in a repo” systems with licences and activity ratings, see **[hft.md/open-hf](https://hft.md/open-hf/)**.
 
 ## Backtesting & research frameworks
 
@@ -148,7 +148,7 @@ The full, tagged list of agents is on **[quants.md/agents](https://quants.md/age
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

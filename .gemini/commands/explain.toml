@@ -1,0 +1,10 @@
+description = "Explain a strategy from the library simply, with a numeric example and a quiz"
+prompt = """
+Explain the strategy "{{args}}":
+
+1. Locate its page under `strategies/`. If multiple match, list them and ask which.
+2. Explain in plain English: core idea, one concrete numeric example, why it works (who is on the other side), and how it fails.
+3. If it links a script in `code/strategies/`, run `--synthetic` and explain the output table line by line.
+4. Link the `hft.md` lessons/formulas on the page.
+5. Quiz me with 3 questions, one at a time, waiting for each answer.
+"""

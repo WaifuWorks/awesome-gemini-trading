@@ -61,7 +61,7 @@ Implied volatility (what option prices predict) has usually been higher than the
 
 Carr, P. & Wu, L. (2009). *Variance Risk Premiums.* Review of Financial Studies, 22(3).
 
-<sub>Search the title on Google Scholar or SSRN for a free version. Ask Claude to summarise it with the [strategy-from-paper workflow](../../claude/workflows.md#2-paper--rules).</sub>
+<sub>Search the title on Google Scholar or SSRN for a free version. Ask Claude to summarise it with the [strategy-from-paper workflow](../../gemini/workflows.md#2-paper--rules).</sub>
 
 ## 🔗 Related strategies
 
@@ -78,7 +78,7 @@ Carr, P. & Wu, L. (2009). *Variance Risk Premiums.* Review of Financial Studies,
 
 <div align="center">
 
-**[🗺️ Learning map](../../learning-map/README.md)** · **[🏠 Home](../../README.md)** · **[📈 Strategies](../../strategies/README.md)** · **[🤖 Claude for trading](../../claude/README.md)**
+**[🗺️ Learning map](../../learning-map/README.md)** · **[🏠 Home](../../README.md)** · **[📈 Strategies](../../strategies/README.md)** · **[🤖 Claude for trading](../../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

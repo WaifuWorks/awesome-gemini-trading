@@ -24,10 +24,10 @@ You don't need a $25k/year terminal to learn quant trading. hft.md maintains lar
 | Learning | This repo + [hft.md](https://hft.md) |
 | Data | [yfinance](https://github.com/ranaroussi/yfinance), [FRED](https://fred.stlouisfed.org/), [Ken French factors](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html), [CCXT](https://github.com/ccxt/ccxt) |
 | Research | Python + pandas + the scripts in [`code/`](../code/README.md) |
-| AI assistant | Claude, with this repo's [prompts](../claude/prompts.md) |
+| AI assistant | Claude, with this repo's [prompts](../gemini/prompts.md) |
 | Claude Code tools | Read-only MCPs from [quants.md](https://quants.md/mcps/) |
 | Paper trading | A broker paper account (e.g. Alpaca), see [brokers](brokers-and-apis.md) |
-| Journal | A CSV + the [journal prompt](../claude/workflows.md#7-review--journal) |
+| Journal | A CSV + the [journal prompt](../gemini/workflows.md#7-review--journal) |
 
 > [!TIP]
 > **Enjoying this?** I post a new free quant / Claude trading resource almost every day on 𝕏.  
@@ -37,7 +37,7 @@ You don't need a $25k/year terminal to learn quant trading. hft.md maintains lar
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

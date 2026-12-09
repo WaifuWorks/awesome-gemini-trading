@@ -37,7 +37,7 @@ Copy this into your project and tick it honestly before you believe a result.
 ### Before paper trading
 - [ ] Written kill-switch rules (max drawdown, max daily loss, what proves me wrong)
 - [ ] Position-sizing rule decided ([sizing guide](../risk/position-sizing.md))
-- [ ] Guardrails installed if Claude can reach a broker ([guardrails](../claude/guardrails.md))
+- [ ] Guardrails installed if Claude can reach a broker ([guardrails](../gemini/guardrails.md))
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20backtesting%2Fchecklist.md.%20Then%20audit%20code%2Fstrategies%2Fmomentum_cross_sectional.py%20against%20every%20item%20in%20the%20checklist%2C%20mark%20each%20as%20pass%20%2F%20fail%20%2F%20not%20applicable%20with%20a%20one-line%20reason%2C%20and%20propose%20concrete%20code%20changes%20for%20every%20fail.&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -49,7 +49,7 @@ Copy this into your project and tick it honestly before you believe a result.
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

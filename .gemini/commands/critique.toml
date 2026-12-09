@@ -1,0 +1,11 @@
+description = "Hostile quant review of a backtest, script, or strategy spec"
+prompt = """
+Review `{{args}}` as a skeptical portfolio manager at a quant fund.
+
+1. Read the file, its imports, `backtesting/pitfalls.md`, and `backtesting/checklist.md`.
+2. Check all 12 pitfalls and cite exact line numbers.
+3. If runnable, run with `--synthetic` first and inspect net vs gross and hold-out vs full sample.
+4. Output Verdict (pass / fix / reject), Top issues ranked by severity with fixes, and the next 3 tests to run.
+
+Be direct, not polite. Run code to get numbers.
+"""

@@ -42,8 +42,8 @@ One focused hour a day. Each day has **one thing to read or watch**, **one thing
 - [ ] **Day 24**: [Pre-flight checklist](../backtesting/checklist.md). Apply it to one script.
 - [ ] **Day 25**: [Position sizing](../risk/position-sizing.md) + [Kelly](../risk/kelly.md) + [hft.md Kelly lesson](https://hft.md/learn/kelly/).
 - [ ] **Day 26**: [Drawdowns & crashes](../risk/drawdowns-and-crashes.md) + [hft.md crash guide](https://hft.md/crash/).
-- [ ] **Day 27**: [Claude Code setup](../claude/getting-started.md). Open this repo in Claude Code and try `/learn`.
-- [ ] **Day 28**: [Workflow: idea → spec → backtest](../claude/workflows.md). Write the spec for your own idea.
+- [ ] **Day 27**: [Claude Code setup](../gemini/getting-started.md). Open this repo in Claude Code and try `/learn`.
+- [ ] **Day 28**: [Workflow: idea → spec → backtest](../gemini/workflows.md). Write the spec for your own idea.
 - [ ] **Day 29**: Backtest your idea with a hold-out. Ask the skeptic: [![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=Act%20as%20a%20hostile%20quant%20reviewer.%20I%27ll%20paste%20my%20backtest%20code%20and%20results%3B%20give%20pass%2Ffix%2Freject%20with%20reasons%20and%20the%20next%203%20tests%20to%20run.)
 - [ ] **Day 30**: Write your rules for paper trading: max loss per day, exit criteria, what would prove you wrong. 🎉
 
@@ -57,7 +57,7 @@ One focused hour a day. Each day has **one thing to read or watch**, **one thing
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

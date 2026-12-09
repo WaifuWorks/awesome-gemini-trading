@@ -75,7 +75,7 @@ python code/strategies/low_volatility.py --plot      # save an equity curve PNG
 
 Ang, A., Hodrick, R., Xing, Y. & Zhang, X. (2006). *The Cross-Section of Volatility and Expected Returns.* Journal of Finance, 61(1). See also Baker, Bradley & Wurgler (2011), Financial Analysts Journal.
 
-<sub>Search the title on Google Scholar or SSRN for a free version. Ask Claude to summarise it with the [strategy-from-paper workflow](../../claude/workflows.md#2-paper--rules).</sub>
+<sub>Search the title on Google Scholar or SSRN for a free version. Ask Claude to summarise it with the [strategy-from-paper workflow](../../gemini/workflows.md#2-paper--rules).</sub>
 
 ## 🔗 Related strategies
 
@@ -92,7 +92,7 @@ Ang, A., Hodrick, R., Xing, Y. & Zhang, X. (2006). *The Cross-Section of Volatil
 
 <div align="center">
 
-**[🗺️ Learning map](../../learning-map/README.md)** · **[🏠 Home](../../README.md)** · **[📈 Strategies](../../strategies/README.md)** · **[🤖 Claude for trading](../../claude/README.md)**
+**[🗺️ Learning map](../../learning-map/README.md)** · **[🏠 Home](../../README.md)** · **[📈 Strategies](../../strategies/README.md)** · **[🤖 Claude for trading](../../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

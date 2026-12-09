@@ -28,7 +28,7 @@ Prefer it automated inside Claude Code? quants.md has ready-made components:
 - [backtest-skeptic agent](https://quants.md/agents/backtest-skeptic/): pass / fix / reject review
 - [lookahead-bias-check hook](https://quants.md/hooks/lookahead-bias-check/): flags code that can leak the future
 
-See the [Claude workflows](../claude/workflows.md) for how they fit together.
+See the [Claude workflows](../gemini/workflows.md) for how they fit together.
 
 ## Learn the statistics behind it
 
@@ -43,7 +43,7 @@ See the [Claude workflows](../claude/workflows.md) for how they fit together.
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../gemini/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

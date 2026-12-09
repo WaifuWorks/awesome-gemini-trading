@@ -1,0 +1,13 @@
+description = "Turn a trading idea into a written spec and an honest backtest using code/qtlib.py"
+prompt = """
+Idea: {{args}}
+
+1. Read `backtesting/checklist.md` and `code/qtlib.py`.
+2. Turn the idea into a one-page spec by asking one question at a time for anything ambiguous (universe, signal, entry/exit, sizing, rebalance frequency, costs, benchmark, rejection threshold). Save to `research/<short-name>-spec.md`.
+3. Implement `code/strategies/<short_name>.py` using `code/qtlib.py` (`base_args`, `load_prices`, `backtest`, `report`, `--synthetic`).
+4. Run `--synthetic` first (must NOT look great on random data), then real data if available.
+5. Interpret net vs gross, hold-out vs full sample, t-stat, drawdown, and turnover.
+6. Walk `backtesting/checklist.md` and propose the next 3 robustness tests.
+
+Never use future data. Execute on the next bar (`lag=1`). Always include costs.
+"""
